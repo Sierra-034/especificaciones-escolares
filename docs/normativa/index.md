@@ -39,6 +39,15 @@ más volátil. Si una reforma solo toca parámetros o políticas, el modelo de d
 forma. Además, al comparar niveles, una capacidad donde solo cambian parámetros puede ser núcleo
 con configuración; una donde cambia la forma de la regla es candidata a módulo intercambiable.
 
+### Vigencia: a quién aplica cada regla
+
+Las reformas casi nunca son retroactivas. Por ejemplo, el Manual de Lineamientos del TecNM de 2015
+aplica a quienes ingresaron desde el ciclo 2015-2016; quienes ingresaron antes siguieron con los
+lineamientos anteriores. En un mismo plantel pueden convivir varios juegos de reglas a la vez,
+según el plan de estudios o la generación del estudiante. Por eso cada ficha dice a quién aplica,
+y cada invariante, política o parámetro puede precisarlo en su columna «Aplica a». El modelo de
+dominio debe poder resolver qué regla rige a cada estudiante.
+
 ### Orden de autoridad
 
 Cuando dos fuentes se contradicen, manda la de mayor jerarquía: ley y acuerdos publicados en

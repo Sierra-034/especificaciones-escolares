@@ -1,8 +1,7 @@
 # Ficha: TecNM · Cap. 5 · Evaluación y acreditación de asignaturas
 
 **Fuente:** FUE-TECNM-ML2015, numerales 5.1 a 5.5
-**Consultada:** 2026-12-03, en la [copia por capítulos del Tec de Ocotlán](https://ocotlan.tecnm.mx/Navegacion/Calidad/Manual_de_Lineamientos/Manual_de_Lineamientos_TecNM%20Capitulo%205%20Ev%20y%20Acr%20de%20Asignaturas.pdf)
-**Aplica a:** estudiantes de nuevo ingreso desde el ciclo 2015-2016, planes por competencias profesionales (cap. 2). Quienes ingresaron antes siguen con los lineamientos de 2009-2010 *(por verificar)*
+**Consultada:** 2026-12-03, en la [copia del Tec de Irapuato, sin anexos](https://irapuato.tecnm.mx/vida_en_el_campus/estudiantes/documentos/TECNM%20Manual_de_Lineamientos_TecNM%20SinAnxs.pdf), pp. 14–28**Aplica a:** estudiantes de nuevo ingreso desde el ciclo 2015-2016, planes por competencias profesionales (cap. 2). Quienes ingresaron antes siguen con los lineamientos de 2009-2010 *(por verificar)*
 **Leída por:** Samuel Gómez, con apoyo de Claude
 **Estado:** en lectura
 

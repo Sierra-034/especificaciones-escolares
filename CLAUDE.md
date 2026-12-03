@@ -44,3 +44,15 @@ Un PCE (propuesta de cambio al estándar) es un *pull request*. Nunca hagas comm
 python herramientas/verificar_catalogo.py
 mkdocs build --strict
 ```
+
+## Forma de trabajo
+
+- Este repo es el **qué** y **cómo se comprueba**. La implementación (plataforma-escolar)
+  es el **cómo** y consume el estándar por una etiqueta `esp-…` publicada.
+- La implementación nunca cambia el estándar. Si al implementar aparece un hueco o una
+  contradicción, se anota y entra aquí como PCE.
+- Un tema por rama `pce/…`, con un PR que crece mientras se trabaja.
+- Las reglas del dominio no se inventan: salen de la normativa, con su ficha y numeral
+  (`docs/normativa/`).
+- Las decisiones tomadas en conversación se escriben en el repo; no se quedan en el chat.
+- Claude propone y redacta; la persona revisa, hace los commits, aprueba, fusiona y etiqueta.

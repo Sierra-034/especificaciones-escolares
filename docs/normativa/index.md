@@ -33,6 +33,12 @@ educación media superior (DGETI, DGETA, Conalep).
 | Parámetro | Número que puede cambiar entre niveles | Escala 0–100, mínimo 70 |
 | Término | Palabra del glosario de la fuente; alimenta el lenguaje del dominio | Competencia alcanzada |
 
+**Por qué separamos invariantes, políticas y parámetros:** cambian a ritmos distintos. Las
+capacidades y entidades casi nunca cambian; las políticas cambian a veces; los parámetros son lo
+más volátil. Si una reforma solo toca parámetros o políticas, el modelo de dominio conserva su
+forma. Además, al comparar niveles, una capacidad donde solo cambian parámetros puede ser núcleo
+con configuración; una donde cambia la forma de la regla es candidata a módulo intercambiable.
+
 ### Orden de autoridad
 
 Cuando dos fuentes se contradicen, manda la de mayor jerarquía: ley y acuerdos publicados en

@@ -18,11 +18,14 @@ columna «Aplica a» de su renglón.
 
 | Proceso | Qué pasa | Numeral |
 |---|---|---|
+| Integración de la evaluación sumativa | Al final del curso se verifica el alcance de cada competencia con los instrumentos de evaluación | 5.4.1.6 |
 
 ## Roles
 
 | Rol | Qué hace en este lineamiento | Numeral |
 |---|---|---|
+| Profesor(a) | Presenta la instrumentación didáctica al inicio del curso y valora las competencias | 5.4.1.4, 5.4.1.6 |
+| Academia | Elabora de manera colegiada la instrumentación didáctica | 5.4.1.4 |
 
 ## Registros
 
@@ -40,6 +43,7 @@ columna «Aplica a» de su renglón.
 | Regla | Aplica a | Numeral |
 |---|---|---|
 | La calificación de una asignatura se deriva de las valoraciones de sus competencias (específicas y genéricas); solo existe si todas fueron alcanzadas, y es su promedio | — | 5.4.2.1, 5.4.2.10, 5.4.3.4 |
+| La evaluación diagnóstica no forma parte de la evaluación sumativa | — | 5.4.1.1 |
 
 ## Políticas
 
@@ -50,6 +54,8 @@ columna «Aplica a» de su renglón.
 
 | Parámetro | Valor en esta fuente | Aplica a | Numeral |
 |---|---|---|---|
+| Duración del curso semestral | 16 semanas efectivas | — | 5.4.1.3 |
+| Duración del curso de verano | 6 semanas efectivas | — | 5.4.1.3 |
 
 ## Términos
 
@@ -59,6 +65,9 @@ columna «Aplica a» de su renglón.
 | Evaluación sumativa | La que valora el grado alcanzado en las competencias para asignar calificaciones y decidir la acreditación | 5.3 |
 | Acreditación | Forma en que se confirma que el estudiante alcanza las competencias | 5.3 |
 | Primera / segunda oportunidad | Evaluación sumativa durante el curso / de complementación al final. Coloquialmente, «parciales» y «final» | 5.4.2.10, 5.4.2.11 |
+| Curso ordinario / de repetición / especial | Formas en que se instrumenta una asignatura; ver 5.4.2.3 a 5.4.2.5 | 5.4.1.2 |
+| Periodo semestral / de verano | Periodos en que puede impartirse un curso | 5.4.1.2 |
+| Instrumentación didáctica | Documento con competencias, estrategias e instrumentos de evaluación de la asignatura (Anexo I) | 5.4.1.4 |
 
 ## Preguntas abiertas
 
@@ -70,3 +79,4 @@ columna «Aplica a» de su renglón.
 - ¿Cómo se obtiene el promedio: se redondea, se trunca o conserva decimales?
 - **(Importante)** ¿Cómo se obtiene el valor numérico: se redondea, se trunca o conserva decimales? ¿Se aplica a cada competencia, al promedio o a ambos? No aparece en el manual. Hipótesis: se redondea hacia arriba.
 - ¿Cómo se estructuran las competencias dentro de un programa de estudio (una por unidad, una general, genéricas)? Leer uno o dos programas reales.
+- Instrumentación didáctica, evaluación diagnóstica y formativa: fuera de Acreditación por ahora; candidatas a un módulo futuro de aula (5.4.1.1, 5.4.1.4, 5.4.1.5).

@@ -12,7 +12,7 @@ columna «Aplica a» de su renglón.
 
 ## Capacidad
 
-*Por llenar.*
+**Acreditar asignaturas.** Registrar la valoración sumativa de cada competencia de un estudiante en un curso, determinar con ella si acredita la asignatura en ese intento y con qué calificación, y llevar la trayectoria de intentos del estudiante en cada asignatura (ordinario, repetición, especial) hasta acreditarla o agotar las oportunidades (5.1, 5.3, 5.4.1.2).
 
 ## Procesos
 
@@ -28,6 +28,12 @@ columna «Aplica a» de su renglón.
 
 | Registro | Clase (entidad, evento, vista, documento emitido, objeto de valor) | Por qué | Numeral |
 |---|---|---|---|
+| Asignatura | Referencia (catálogo académico) | Definida por el TecNM; este módulo la consulta, no la modifica | 5.1, 5.4.1.2 |
+| Programa de estudio y sus competencias | Referencia; las competencias en composición con el programa | Una competencia no existe fuera de su programa | 5.1, 5.4.1.1, 5.4.2.10 |
+| Curso | Entidad | La asignatura impartida en un periodo, con profesor y grupo | 5.4.1.2, 5.4.1.3 |
+| Estudiante en curso | Entidad | Un intento: tipo de curso, oportunidades, valoraciones y resultado | 5.4.2.2, 5.4.2.9 |
+| Trayectoria del estudiante en la asignatura | Entidad | Todos los intentos hasta acreditar o agotar el especial | 5.4.2.4, 5.4.2.5 |
+| Valoración de una competencia | Objeto de valor | Nivel de desempeño y valor numérico; no tiene vida propia | 5.3, 5.4.3.1 |
 
 ## Invariantes
 
@@ -49,6 +55,10 @@ columna «Aplica a» de su renglón.
 
 | Término | Definición de la fuente | Numeral |
 |---|---|---|
+| Competencia profesional | Integración y aplicación estratégica de conocimientos, procedimientos y actitudes para resolver problemas | 22 |
+| Evaluación sumativa | La que valora el grado alcanzado en las competencias para asignar calificaciones y decidir la acreditación | 5.3 |
+| Acreditación | Forma en que se confirma que el estudiante alcanza las competencias | 5.3 |
+| Primera / segunda oportunidad | Evaluación sumativa durante el curso / de complementación al final. Coloquialmente, «parciales» y «final» | 5.4.2.10, 5.4.2.11 |
 
 ## Preguntas abiertas
 
@@ -58,3 +68,5 @@ columna «Aplica a» de su renglón.
 - ¿Hay una edición del manual posterior a octubre de 2015?
 - En EMS, ¿la calificación se asigna a la asignatura directamente o también se deriva de competencias? Si la forma difiere, Acreditación es candidata a módulo intercambiable por nivel.
 - ¿Cómo se obtiene el promedio: se redondea, se trunca o conserva decimales?
+- **(Importante)** ¿Cómo se obtiene el valor numérico: se redondea, se trunca o conserva decimales? ¿Se aplica a cada competencia, al promedio o a ambos? No aparece en el manual. Hipótesis: se redondea hacia arriba.
+- ¿Cómo se estructuran las competencias dentro de un programa de estudio (una por unidad, una general, genéricas)? Leer uno o dos programas reales.

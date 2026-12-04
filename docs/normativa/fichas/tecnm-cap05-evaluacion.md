@@ -18,7 +18,10 @@ columna «Aplica a» de su renglón.
 
 | Proceso | Qué pasa | Numeral |
 |---|---|---|
-| Integración de la evaluación sumativa | Al final del curso se verifica el alcance de cada competencia con los instrumentos de evaluación | 5.4.1.6 |
+| Integración de la evaluación sumativa | Al final del curso se verifica el alcance de cada competencia | 5.4.1.6 |
+| Evaluación diagnóstica *(fuera de alcance por ahora: aula)* | Al inicio del curso, con base en las competencias previas | 5.4.1.1 |
+| Presentación de la instrumentación didáctica *(fuera de alcance por ahora: aula)* | El profesor da a conocer competencias, estrategias e instrumentos | 5.4.1.4 |
+| Evaluación formativa *(fuera de alcance por ahora: aula)* | Durante todo el curso | 5.4.1.5 |
 
 ## Roles
 

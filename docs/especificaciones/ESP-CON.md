@@ -1,11 +1,13 @@
 ---
 id: ESP-CON
-version: 0.5.0
+version: 0.5.1
 estado: borrador
 ---
-# ESP-CON · Constancias y verificación (v0.5)
+# ESP-CON · Constancias y verificación (v0.5.1)
 
 > Migrado el 2026-11-13 desde [Especificación v0.2: constancias y verificación (ESP-CON)](https://claude.ai/artifact/HadS5sL44Nwt2atfCpnbQv) (fecha del original: 2026-11-12). Texto copiado sin cambios; la fuente de verdad desde ahora es este archivo.
+
+**Versión 0.5.1 (2026-12-16).** Corrige el formato de la CURP enmascarada en `datos_visibles`. El ejemplo `LOMA******MX**` y el patrón del contrato tenían 14 caracteres y dejaban ver las posiciones 11 y 12 (el sexo y la primera letra de la entidad), no la homoclave; una CURP tiene 18 y la homoclave son sus 2 últimos. Ahora el ejemplo es `LOMA************A7` y el contrato (0.3.1) pide 4 caracteres, 12 `*` y la homoclave. No cambia qué datos se muestran ni las pruebas.
 
 **Versión 0.5 (2026-11-19).** El [contrato OpenAPI](https://github.com/Sierra-034/especificaciones-escolares/blob/main/contratos/openapi.yaml) (`contratos/openapi.yaml`) pasa de esqueleto a contrato completo: las 12 operaciones de esta especificación y `GET /v0/llaves`, con esquemas, errores y, en cada ruta, sus historias y pruebas. Resuelve P-06 (cuerpos de las respuestas) y P-17 (versiones del contrato). Pedir un código responde un mensaje genérico, sin el contacto ([ADR-0015](../adr/0015-codigo-sin-contacto-en-respuesta.md)); C-26 cambia. Emitir una constancia pide el rol `alumno`. Errores nuevos: `solicitud-invalida`, `token-invalido` y `plantilla-ya-existe`. Pendientes nuevos P-22 y P-23.
 
@@ -136,7 +138,7 @@ El servidor calcula `resultado` con lo que sabe: si el folio existe, si está an
     "grupo": "A",
     "ciclo": "2026-2027",
     "emitida_en": "2026-11-12T16:00:00Z",
-    "curp_enmascarada": "LOMA******MX**"
+    "curp_enmascarada": "LOMA************A7"
   }
 }
 ```
@@ -149,7 +151,7 @@ El servidor calcula `resultado` con lo que sabe: si el folio existe, si está an
 
 **Datos visibles al verificar (ADR-008)**
 
-La página pública muestra uno de cuatro resultados (válida, vencida, anulada, no encontrada) y, si existe, nombre completo, plantel, semestre, grupo, ciclo, fecha de emisión y CURP enmascarada (solo los 4 primeros caracteres y los 2 de la homoclave). NO DEBE mostrar la matrícula ni la CURP completa. El servidor DEBE limitar `GET /v0/verificar/{folio}` a 60 consultas por IP por minuto (configurable); al pasarse responde 429 `demasiadas-solicitudes`.
+La página pública muestra uno de cuatro resultados (válida, vencida, anulada, no encontrada) y, si existe, nombre completo, plantel, semestre, grupo, ciclo, fecha de emisión y CURP enmascarada (solo los 4 primeros caracteres y los 2 de la homoclave, que son los 2 últimos; los otros 12 van como `*`: `LOMA************A7`). NO DEBE mostrar la matrícula ni la CURP completa. El servidor DEBE limitar `GET /v0/verificar/{folio}` a 60 consultas por IP por minuto (configurable); al pasarse responde 429 `demasiadas-solicitudes`.
 
 **Rotar, retirar y revocar llaves (ADR-0011)**
 
